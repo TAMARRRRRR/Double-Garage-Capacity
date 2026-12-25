@@ -113,7 +113,7 @@ Please open an [Issue](https://github.com/Brock31400/Double-Garage-Capacity/issu
 
 ## ❤️ Credits
 
-- **Brock31400** — Project creator and testing.
+- **Me** — Project creator and testing.
 - **DarthPotato** — Original Two-Car Garages positioning work.
 - **VISE** — Modding framework.
 - **ChatGPT & Claude** — AI-assisted development.
