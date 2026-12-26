@@ -2,7 +2,7 @@
 
 ![Double Garage Capacity](cover.jpg)
 
-![Version](https://img.shields.io/badge/Version-0.7.2-blue)
+![Version](https://img.shields.io/badge/Version-0.7.3-blue)
 ![Game](https://img.shields.io/badge/GTA-Story_Mode-orange)
 ![VISE](https://img.shields.io/badge/VISE-0.9.7%2B-green)
 ![Status](https://img.shields.io/badge/Status-Experimental-yellow)
@@ -46,22 +46,20 @@ Download the mod ZIP from the Assets section.
 ## ⚙️ Requirements
 
 - GTA VI 1.0.2.1
-- Larp-More-Better 0.8.1
-- VISE 0.9.7
+- Larp-More-Better 0.9.1
+- VISE 1.0.1
 - Windows 64-bit
 
-Compatibility with VISE 0.9.8 remains unconfirmed.
 
 ## 🔧 Installation
 
 1. Close the game and launcher.
-2. Create a complete backup of your LMB installation, including the data and mods folders.
-3. Use a separate offline test copy.
-4. Make sure VISE is installed and working.
-5. Extract the downloaded ZIP archive.
-6. Copy GaragesDoubles.asi into your bin/plugins folder.
-7. Launch Story Mode and wait at least 20 seconds with menus closed.
-8. Check your garage capacity and existing vehicles before saving.
+2. Back up your entire data folder.
+3. Install VISE 1.0.1 in the main game directory, next to larp.exe.
+4. Extract the downloaded ZIP archive.
+5. Copy GaragesDoubles.asi into the plugins folder.
+6. Remove any previous TCG081.asi or duplicate installation.
+7. Launch Story Mode and wait at least 20 seconds.
 
 English and French installation guides are included in the download.
 
@@ -84,6 +82,13 @@ Always keep a complete backup of your original installation.
 Restore your original backup if necessary.
 
 ## 📝 Changelog
+
+### Version 0.7.3
+
+– Added support for Larp More Better 0.9.1 with VISE 1.0.1.
+– Verified two parking spaces in 8 owned garages and all 11 purchase templates.
+– Updated installation instructions for the new launcher layout.
+
 
 ### Version 0.7.2
 
